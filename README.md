@@ -16,7 +16,7 @@ I'm a Computer Engineering student at **Southern Leyte State University**, expec
 
 | Project | What it is |
 | --- | --- |
-| 🐷 **Pig Pen Monitoring System** | Thesis project with a web dashboard for ammonia, temperature, humidity and flushing/water mist |
+| 🐷 **Pig Pen Monitoring System** | Thesis project with a web dashboard for ammonia, temperature, humidity and flushing and water mist |
 | 🐾 **Automatic IoT Pet Feeder** | An IoT device for feeding pets automatically |
 | 🤖 **Sumobot** | A sumo wrestling robot |
 
