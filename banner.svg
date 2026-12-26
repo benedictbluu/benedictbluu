@@ -35,11 +35,11 @@
 <!-- serial monitor -->
 <rect x="50" y="170" width="560" height="190" rx="10" fill="#07140f"/>
 <g fill="#7dffb0" font-size="22" xml:space="preserve">
-<text class="l" style="animation-delay:0s" x="72" y="203">&gt; booting benedict.ino</text>
-<text class="l" style="animation-delay:.8s" x="72" y="232">&gt; embedded systems ... OK</text>
+<text class="l" style="animation-delay:0s" x="72" y="203">&gt; Booting benedict.ino</text>
+<text class="l" style="animation-delay:.8s" x="72" y="232">&gt; Embedded Systems ... OK</text>
 <text class="l" style="animation-delay:1.6s" x="72" y="261">&gt; IoT ................ OK</text>
-<text class="l" style="animation-delay:2.4s" x="72" y="290">&gt; software + hardware  OK</text>
+<text class="l" style="animation-delay:2.4s" x="72" y="290">&gt; Software + Hardware  OK</text>
 <text class="l" style="animation-delay:3.2s" x="72" y="319">&gt; Figma UI/UX ........ OK</text>
-<text class="l" style="animation-delay:4s" x="72" y="348">&gt; status: open for OJT</text>
+<text class="l" style="animation-delay:4s" x="72" y="348">&gt; Status: open for OJT</text>
 </g>
 </svg>
