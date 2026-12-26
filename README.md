@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="www.linkedin.com/in/john-benedict-sajol-909962413"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="https://YOUR_USERNAME.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0d3b2e?style=for-the-badge&logo=githubpages&logoColor=white"></a>
   <a href="mailto:johnbenedictsaj@gmail.com"><img src="https://img.shields.io/badge/Email-c9973f?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
